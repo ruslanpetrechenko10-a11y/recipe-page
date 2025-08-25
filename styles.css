@@ -1,0 +1,150 @@
+.young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.outfit-regular {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+.outfit-semibold {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+.outfit-bold {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+.heading1{
+  color:#000000;
+  font-size : 40px;
+  line-height: 100%;
+}
+
+.heading2{
+  color:#000000;
+  font-size : 16px;
+  line-height: 100%;
+}
+
+.headings{
+  color:#654051;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+.body-reg{
+  color: #654051;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+.nutre{
+  color: #744442;
+  font-size: 24px;
+  line-height:100% ;
+}
+
+.inc{
+  color: #744442;
+  font-size: 24px;
+  line-height: 100%;
+}
+
+.bg-pink{
+  background-color: #FFF6FE;
+  padding: 28px;
+}
+ul ol{
+  padding-left: 28px;
+}
+li{
+  padding-left: 22px;
+  margin-bottom: 28px;
+}
+
+body{
+  background-color: #F3E5D8;
+  padding:125px 0 ;
+}
+main{
+max-width: 736px;
+background-color: #FFFFFF;
+padding: 40px;
+border-radius: 24px;
+margin-left: auto;
+margin-right: auto;
+}
+
+img{
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+body,h1 , h2 ,p, ul , ol,hr{
+  margin: 0;
+
+}
+h1{
+  margin-bottom: 24px;
+}
+section:not(:last-child){
+  margin-bottom: 32px;
+}
+hr{
+  margin-bottom: 32px;
+  border-color: #EDEDED;
+}
+.bg-pink h2{
+  margin-bottom: 16px;
+}
+h2{
+  margin-bottom: 24px;
+}
+table{
+  
+  width: 100%;
+  border-collapse: collapse;
+}
+th{
+  
+  text-align: left;
+  padding-left:  32px;
+
+
+
+}
+
+
+th,td{
+  width: 50%;
+  padding-top: 12px;
+  
+}
+*{
+  box-sizing: border-box;
+}
+section:last-child p{
+  margin-bottom: 24px;
+}
+tr:not(:last-child) th,tr:not(:last-child) td{
+  border-bottom:1px solid #FFFFFF;
+  padding-bottom: 12px;
+}
+td{
+  color:#744442;
+}
